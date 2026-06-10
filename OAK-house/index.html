@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Oak House | Interior Design</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <div class="logo-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <rect
+                width="40"
+                height="40"
+                rx="20"
+                fill="currentColor"
+                opacity="0.1" />
+              <path
+                d="M20 10L12 18H16V28H24V18H28L20 10Z"
+                fill="currentColor" />
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-title">THE OAK HOUSE</span>
+            <span class="logo-subtitle">INTERIOR DESIGN</span>
+          </div>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#journal" class="nav-link">Journal</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-image">
+        <img src="img/hero.JPG" alt="Elegant Interior Design" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <div class="container">
+          <h1 class="hero-title fade-in">
+            THOUGHTFUL<br />
+            SPACES.<br />
+            TIMELESS<br />
+            LIVING.
+          </h1>
+          <p class="hero-subtitle fade-in-delay">
+            We create refined, liveable interiors that are tailored to you and
+            built to last.
+          </p>
+          <a href="#portfolio" class="btn btn-primary fade-in-delay-2">
+            EXPLORE OUR WORK
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path
+                d="M3 8H13M13 8L9 4M13 8L9 12"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content reveal-left">
+            <span class="section-label">ABOUT</span>
+            <h2 class="section-title">DESIGN THAT<br />FEELS LIKE HOME</h2>
+            <p class="section-text">
+              The Oak House is an interior design studio specializing in
+              timeless, considered spaces that reflect how you live. From
+              concept to completion, we bring warmth, balance and intention to
+              every detail.
+            </p>
+            <a href="#" class="btn btn-text">
+              OUR STORY
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path
+                  d="M3 8H13M13 8L9 4M13 8L9 12"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+          <div class="about-image reveal-right">
+            <img src="img/about.JPG" alt="Interior Design Detail" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header text-center reveal-up">
+          <span class="section-label">SERVICES</span>
+          <h2 class="section-title">HOW WE CAN HELP</h2>
+          <p class="section-text max-width-600">
+            From full-service interior design to curated consultations, we offer
+            a range of services tailored to your needs.
+          </p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal-up" data-delay="0">
+            <div class="service-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <rect
+                  x="8"
+                  y="8"
+                  width="32"
+                  height="32"
+                  stroke="currentColor"
+                  stroke-width="2" />
+                <line
+                  x1="8"
+                  y1="20"
+                  x2="40"
+                  y2="20"
+                  stroke="currentColor"
+                  stroke-width="2" />
+                <line
+                  x1="24"
+                  y1="20"
+                  x2="24"
+                  y2="40"
+                  stroke="currentColor"
+                  stroke-width="2" />
+              </svg>
+            </div>
+            <h3 class="service-title">FULL SERVICE DESIGN</h3>
+            <p class="service-text">
+              End-to-end design and project management for residential and
+              commercial spaces.
+            </p>
+            <a href="#" class="service-link">
+              LEARN MORE
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path
+                  d="M2 6H10M10 6L6 2M10 6L6 10"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+          <div class="service-card reveal-up" data-delay="100">
+            <div class="service-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <rect
+                  x="12"
+                  y="28"
+                  width="24"
+                  height="16"
+                  rx="2"
+                  stroke="currentColor"
+                  stroke-width="2" />
+                <path
+                  d="M16 28V20C16 16.6863 18.6863 14 22 14H26C29.3137 14 32 16.6863 32 20V28"
+                  stroke="currentColor"
+                  stroke-width="2" />
+              </svg>
+            </div>
+            <h3 class="service-title">PARTIAL DESIGN</h3>
+            <p class="service-text">
+              Focused design support for specific spaces, perfect for
+              renovations or updates.
+            </p>
+            <a href="#" class="service-link">
+              LEARN MORE
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path
+                  d="M2 6H10M10 6L6 2M10 6L6 10"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+          <div class="service-card reveal-up" data-delay="200">
+            <div class="service-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <path
+                  d="M24 8V28"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round" />
+                <ellipse
+                  cx="24"
+                  cy="32"
+                  rx="12"
+                  ry="4"
+                  stroke="currentColor"
+                  stroke-width="2" />
+                <path
+                  d="M16 20H32"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="service-title">DESIGN CONSULTATION</h3>
+            <p class="service-text">
+              Expert advice and tailored recommendations to help you move
+              forward with clarity.
+            </p>
+            <a href="#" class="service-link">
+              LEARN MORE
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path
+                  d="M2 6H10M10 6L6 2M10 6L6 10"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+          <div class="service-card reveal-up" data-delay="300">
+            <div class="service-icon">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <path
+                  d="M24 8C20 8 18 12 18 16C18 20 20 24 24 28C28 24 30 20 30 16C30 12 28 8 24 8Z"
+                  stroke="currentColor"
+                  stroke-width="2" />
+                <path
+                  d="M24 28V40"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round" />
+                <path
+                  d="M16 40H32"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="service-title">DETAILS & STYLING</h3>
+            <p class="service-text">
+              The finishing touches that bring your space to life with character
+              and cohesion.
+            </p>
+            <a href="#" class="service-link">
+              LEARN MORE
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path
+                  d="M2 6H10M10 6L6 2M10 6L6 10"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <div class="section-header text-center reveal-up">
+          <span class="section-label">PORTFOLIO</span>
+          <h2 class="section-title">SPACES DESIGNED FOR LIVING</h2>
+          <a href="#" class="btn btn-outline">VIEW ALL PROJECTS</a>
+        </div>
+        <div class="portfolio-grid">
+          <div class="portfolio-item reveal-up" data-delay="0">
+            <div class="portfolio-image">
+              <img src="img/living-room.JPG" alt="Living Room Project" />
+              <div class="portfolio-overlay">
+                <div class="portfolio-info">
+                  <h3>Modern Living Room</h3>
+                  <p>Residential Design</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-item reveal-up" data-delay="0">
+            <div class="portfolio-image">
+              <img src="img/kitchen.jpg" alt="Kitchen Project" />
+              <div class="portfolio-overlay">
+                <div class="portfolio-info">
+                  <h3>Contemporary Kitchen</h3>
+                  <p>Full Renovation</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-item reveal-up" data-delay="200">
+            <div class="portfolio-image">
+              <img src="img/bedroom.JPG" alt="Bedroom Project" />
+              <div class="portfolio-overlay">
+                <div class="portfolio-info">
+                  <h3>Serene Bedroom</h3>
+                  <p>Master Suite</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-item reveal-up" data-delay="300">
+            <div class="portfolio-image">
+              <img src="img/bathroom.jpg" alt="Bathroom Project" />
+              <div class="portfolio-overlay">
+                <div class="portfolio-info">
+                  <h3>Luxury Bathroom</h3>
+                  <p>Spa Retreat</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="logo">
+              <div class="logo-icon">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                  <rect
+                    width="40"
+                    height="40"
+                    rx="20"
+                    fill="currentColor"
+                    opacity="0.1" />
+                  <path
+                    d="M20 10L12 18H16V28H24V18H28L20 10Z"
+                    fill="currentColor" />
+                </svg>
+              </div>
+              <div class="logo-text">
+                <span class="logo-title">THE OAK HOUSE</span>
+                <span class="logo-subtitle">INTERIOR DESIGN</span>
+              </div>
+            </div>
+            <p class="footer-text">
+              Creating timeless, thoughtful interiors that feel like home.
+            </p>
+          </div>
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>NAVIGATION</h4>
+              <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>CONNECT</h4>
+              <ul>
+                <li><a href="#journal">Journal</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>GET IN TOUCH</h4>
+              <ul>
+                <li>
+                  <a href="mailto:info@theoakhouse.com">info@theoakhouse.com</a>
+                </li>
+                <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                <li>London & The Home Counties</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 THE OAK HOUSE INTERIOR DESIGN</p>
+          <div class="footer-legal">
+            <a href="#">PRIVACY POLICY</a>
+            <a href="#">TERMS & CONDITIONS</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
